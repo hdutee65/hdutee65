@@ -14,10 +14,10 @@ Open to **new-grad software engineering roles** in NYC or remote.
 
 ## Tools I use
 
-**Languages:** Python · TypeScript / JavaScript · C++ · Java · SQL
-**Backend & data:** FastAPI · SQLAlchemy · PostgreSQL · SQLite · REST APIs
-**Frontend:** React · Vite · HTML/CSS
-**Quality & DevOps:** pytest · Playwright · GitHub Actions · CodeQL · Docker · Git
+- **Languages:** Python · TypeScript / JavaScript · C++ · Java · SQL
+- **Backend & data:** FastAPI · SQLAlchemy · PostgreSQL · SQLite · REST APIs
+- **Frontend:** React · Vite · HTML/CSS
+- **Quality & DevOps:** pytest · Playwright · GitHub Actions · CodeQL · Docker · Git
 
 ## Contact
 
